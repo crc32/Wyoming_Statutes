@@ -1,0 +1,40 @@
+---
+title: "Title 8 - Chapter 6 - OFFICIAL LANGUAGE"
+title_number: 8
+chapter_number: 6
+article_number: 0
+title_name: "OFFICIAL LANGUAGE"
+sections: 1
+year: 2025
+source: "https://wyoleg.gov/statutes/compress/title08.pdf"
+tags:
+  - wyoming-statutes
+  - title-8
+  - chapter-6
+  - article-0
+---
+
+# TITLE 8 - General Provisions
+## CHAPTER 6 - OFFICIAL LANGUAGE
+
+#### 8-6-101.  English as official language of Wyoming
+(a) English shall be designated as the official language of Wyoming. Except as otherwise provided by law, no state agency or political subdivision of the state shall be required to provide any documents, information, literature or other written materials in any language other than English.
+
+(b) A state agency or political subdivision or its officers or employees may act in a language other than the English language for any of the following purposes:
+
+   (i) To provide information orally to individuals in the course of delivering services to the general public;
+
+   (ii) To comply with federal law;
+
+   (iii) To protect the public health or safety;
+
+   (iv) To protect the rights of parties and witnesses in a civil or criminal action in a court or in an administrative proceeding;
+
+   (v) To provide instruction in foreign and Native American language courses;
+
+   (vi) To provide instruction designed to aid students with limited English proficiency so they can make a timely transition to use of the English language in the public schools;
+
+   (vii) To promote international commerce, trade or tourism;
+
+   (viii) To use terms of art or phrases from languages other than the English language in documents.
+ 

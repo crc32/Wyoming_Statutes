@@ -1,0 +1,29 @@
+---
+title: "Title 2 - Chapter 11 - Article 3 - FOREIGN WILLS"
+title_number: 2
+chapter_number: 11
+article_number: 3
+title_name: "FOREIGN PERSONAL REPRESENTATIVES"
+sections: 3
+year: 2025
+source: "https://wyoleg.gov/statutes/compress/title02.pdf"
+tags:
+  - wyoming-statutes
+  - title-2
+  - chapter-11
+  - article-3
+---
+
+# TITLE 2 - Wills, Decedents' Estates and Probate Code
+## CHAPTER 11 - FOREIGN WILLS
+### ARTICLE 3 - FOREIGN PERSONAL REPRESENTATIVES
+
+#### 2-11-301.  Naming of executors and trustees; generally; appointment of agents for service; bond when executor sole legatee; applicability of provisions
+The testator may name in his will as executor or trustee any person or persons who are residents and citizens of the United States, or any bank or trust company organized under the laws of this state or of the United States and doing business in this state. When it appears to the court having jurisdiction that any individual named as an executor or trustee in any will is not a resident of this state or that any bank or trust company named as executor or trustee is not authorized to do business in this state, the court shall require the executor or trustee to designate a resident, bank or trust company of this state as agent or attorney upon whom any order, notice or process issued out of the courts of this state may be served. Service on the agent or attorney has the same effect as if served upon the nonresident executor or trustee in person. If any nonresident executor or trustee fails to appoint an agent or attorney, the court shall revoke his authority to act. When the person named as executor is also the sole legatee, instead of the bond required by other provisions herein of an executor, he may give a bond to the state in a sum and with sureties the court requires, conditioned only to pay within the time fixed by the court all the debts of the testator which are filed or exhibited within the time fixed by the notice to creditors. He shall return an inventory and appraisement as in other cases. Upon execution and approval of the bond, the filing of the inventory and appraisement and the publication of notice to creditors, the estate of the testator vests absolutely in the sole legatee and the debts of the testator so filed or exhibited become charges against the legatee. Upon breach of the condition of the bond, suit may be instituted on the bond by any creditor in the name of the state for the use of the creditor. The provisions hereof apply to all wills hereafter admitted to probate.
+ 
+#### 2-11-302.  Naming of executors and trustees; powers; generally
+A domiciliary foreign personal representative who has complied with W.S. [[#2-11-301|2-11-301]] may exercise as to assets in this state all powers of a local personal representative and may maintain actions and proceedings in this state subject to any conditions imposed upon nonresident parties generally.
+ 
+#### 2-11-303.  Naming of executors and trustees; limitations
+The power of a domiciliary foreign personal representative under W.S. [[#2-11-302|2-11-302]] shall be exercised only if there is no administration or application therefor pending in this state. A petition for local administration of the estate terminates the power of the foreign personal representative to act under W.S. [[#2-11-302|2-11-302]] but the local court may allow the foreign personal representative to exercise limited powers to preserve the estate. No person who before receiving actual notice of a pending local administration has changed his position in reliance upon the powers of a foreign personal representative shall be prejudiced by reason of the petition for or grant of local administration. The local personal representative is subject to all duties and obligations which have accrued by virtue of the exercise of the powers by the foreign personal representative and may be substituted for him in any action or proceedings in this state.
+ 
